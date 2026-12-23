@@ -12,6 +12,3 @@
 [![](https://komarev.com/ghpvc/?username=aavicharitharth-loyal&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-## 🚀 Projects
-- **[Attendance Tracker](REPO_LINK)**: Tracks class attendance, with history and a bunk calculator.
-- **[File Storage Site](REPO_LINK)**: Stores uploaded files and sorts them automatically.
